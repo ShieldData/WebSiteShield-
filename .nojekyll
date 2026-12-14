@@ -1,0 +1,1 @@
+Tells GitHub Pages to publish the files as they are. Without it, the _astro folder is skipped and the site has no styles.
